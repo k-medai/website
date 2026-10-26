@@ -13,7 +13,7 @@
    },
    {
     "label": "link",
-    "href": "https://ieeexplore.ieee.org/document/11721474"
+    "href": "https://doi.org/10.1109/JSEN.2026.3738820"
    }
   ],
   "lang": "en",
@@ -28,16 +28,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://www.sciencedirect.com/science/article/pii/S0960977626000482/pdfft?md5=c9d404876282c67d80cb03ac2311b457&pid=1-s2.0-S0960977626000482-main.pdf"
+    "label": "pdf",
+    "href": "https://www.sciencedirect.com/science/article/pii/S0960977626000482/pdf"
    },
    {
     "label": "link",
-    "href": "https://www.sciencedirect.com/science/article/pii/S0960977626000482?lid=jua9g5tkojjo&utm_source=braze&utm_medium=email&utm_campaign=STMJ_220042_AUTH_SERV_PPUB&utm_content=07bab9e4-c31e-408b-afa5-1c9ca0f269ca&utm_term=07bab9e4-c31e-408b-afa5-1c9ca0f269ca&DGCID=STMJ_220042_AUTH_SERV_PPUB"
-   },
-   {
-    "label": "news",
-    "href": "https://www.dailymedi.com/news/news_view.php?wr_id=935349"
+    "href": "https://doi.org/10.1016/j.breast.2026.104738"
    }
   ],
   "lang": "en",
@@ -50,7 +46,20 @@
   "title": "Cross-Modal Concept Transfer: from ECG Signals to Images for Explainable Disease Prediction",
   "meta": "Chan Lee, Dasom Noh, Minjy Suh, Hyewon Lee, Sunyoung Kwon*, Medical Image Computing and Computer Assisted Intervention (MICCAI), Strasbourg, France, September 27 - October 1, 2026",
   "award": "early accept, within top 9%",
-  "links": [],
+  "links": [
+   {
+    "label": "pdf",
+    "href": "https://papers.miccai.org/miccai-2026/paper/6146_paper.pdf"
+   },
+   {
+    "label": "link",
+    "href": "https://doi.org/10.1007/978-3-032-38079-1_15"
+   },
+   {
+    "label": "github",
+    "href": "https://github.com/mldlcl2022/CMCT"
+   }
+  ],
   "lang": "en",
   "featured": true,
   "authors": "Chan Lee, Dasom Noh, Minjy Suh, Hyewon Lee, Sunyoung Kwon*",
@@ -65,11 +74,15 @@
   "award": null,
   "links": [
    {
-    "label": "link",
-    "href": "https://link.springer.com/chapter/10.1007/978-3-032-31930-2_36"
+    "label": "pdf",
+    "href": "https://link.springer.com/content/pdf/10.1007/978-3-032-31930-2_36.pdf"
    },
    {
-    "label": "GitHub",
+    "label": "link",
+    "href": "https://doi.org/10.1007/978-3-032-31930-2_36"
+   },
+   {
+    "label": "github",
     "href": "https://github.com/MSY-99/MoE-Graphs"
    }
   ],
@@ -87,6 +100,10 @@
   "award": null,
   "links": [
    {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12989382"
+   },
+   {
     "label": "link",
     "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003381127"
    }
@@ -102,6 +119,10 @@
   "meta": "이찬, 김수현, 노윤우, 전한나, 권선영*, 정보과학회 컴퓨팅의 실제 논문지, pp.434-439, September 2026",
   "award": null,
   "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12989388"
+   },
    {
     "label": "link",
     "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003381133"
@@ -119,6 +140,10 @@
   "award": null,
   "links": [
    {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12933896"
+   },
+   {
     "label": "link",
     "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003368338"
    }
@@ -134,6 +159,10 @@
   "meta": "노다솜, 권선영*, 정보과학회논문지, pp.241-243, May 2026",
   "award": null,
   "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12766248"
+   },
    {
     "label": "link",
     "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12766248"
@@ -151,6 +180,10 @@
   "award": null,
   "links": [
    {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12586198"
+   },
+   {
     "label": "link",
     "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003297264"
    }
@@ -165,7 +198,16 @@
   "title": "희소 오토인코더 기반 흉부 X-ray 비전 인코더의 질병 특이적 개념 노드 선별 및 시각화",
   "meta": "강준희, 이재강, 민수연, 권선영*, 한국컴퓨터종합학술대회 논문집, July 2026",
   "award": null,
-  "links": [],
+  "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12929360"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929360"
+   }
+  ],
   "lang": "ko",
   "featured": false
  },
@@ -176,7 +218,16 @@
   "title": "연구 자동화를 위한 반복 개선 멀티에이전트 파이프라인",
   "meta": "오지석, 허경영, 박경진, 권선영*, 한국컴퓨터종합학술대회 논문집, July 2026",
   "award": null,
-  "links": [],
+  "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12929632"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929632"
+   }
+  ],
   "lang": "ko",
   "featured": false
  },
@@ -187,7 +238,16 @@
   "title": "Sparse Autoencoder 기반 GNN 그래프 임베딩의 화학적 해석 가능 표현 분해",
   "meta": "유진영, 노다솜, 김성훈, 권선영*, 한국컴퓨터종합학술대회 논문집, July 2026",
   "award": null,
-  "links": [],
+  "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12929334"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929334"
+   }
+  ],
   "lang": "ko",
   "featured": false
  },
@@ -198,7 +258,16 @@
   "title": "MoleculeACE와 MoleculeNet 벤치마크에서 분자 특성 예측 모델의 순위 역전 현상 분석",
   "meta": "허경영, 권선영*, 한국컴퓨터종합학술대회 논문집, July 2026",
   "award": null,
-  "links": [],
+  "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12929333"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929333"
+   }
+  ],
   "lang": "ko",
   "featured": false
  },
@@ -244,12 +313,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://onlinelibrary.wiley.com/doi/epdf/10.1111/ctr.70268"
+    "label": "pdf",
+    "href": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ctr.70268"
    },
    {
     "label": "link",
-    "href": "http://dx.doi.org/10.1111/ctr.70268"
+    "href": "https://doi.org/10.1111/ctr.70268"
    }
   ],
   "lang": "en",
@@ -264,12 +333,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://url7417.frontierspartnerships.org/ls/click?upn=u001.mb3J-2FUKVvmoknMOQJkqnRbOOSxHDymRCtTw1gT6aoUiWsZo1-2FBa08halyJO0vaAgRuIEQlQR5jHIKw5D4hhjCpy-2F1BJywSthjLNhYqHuECY-3DXAMG_UjS4DPhFERzlC1JN5cifWiD0828ETitcF0JwSomCTxQUG1HXIOnziaFFKB8IPsDx6kJJncW2xX-2BlCwBzF7r2KMbBS5sm7H7cF-2BFfiuRWzcpXtVabCRGntK7vqP3pPMJpG4jQ2OHyZUkj43rGPNItkayy11R6XGqmAkBJWxcsU6dfchubMXkbA-2BouZZ8RmhEgpBk-2BR1vSAhW6UtjIpKFxyQ-3D-3D"
+    "label": "pdf",
+    "href": "https://www.frontierspartnerships.org/journals/transplant-international/articles/10.3389/ti.2025.14121/pdf"
    },
    {
     "label": "link",
-    "href": "https://www.frontierspartnerships.org/journals/transplant-international/articles/10.3389/ti.2025.14121/pdf"
+    "href": "https://doi.org/10.3389/ti.2025.14121"
    }
   ],
   "lang": "en",
@@ -284,12 +353,16 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://doi.org/10.1016/j.icte.2025.06.004"
+    "label": "pdf",
+    "href": "https://www.sciencedirect.com/science/article/pii/S2405959525000797/pdf"
    },
    {
     "label": "link",
-    "href": "https://www.sciencedirect.com/science/article/pii/S2405959525000797/pdf"
+    "href": "https://doi.org/10.1016/j.icte.2025.06.004"
+   },
+   {
+    "label": "github",
+    "href": "https://github.com/hyeonjin-huinno/CoCL"
    }
   ],
   "lang": "en",
@@ -304,12 +377,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://ieeexplore.ieee.org/ielx8/6287639/10820123/10844080.pdf?tp=&arnumber=10844080&isnumber=10820123&ref="
+    "label": "pdf",
+    "href": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10844080"
    },
    {
     "label": "link",
-    "href": "https://ieeexplore.ieee.org/document/10844080"
+    "href": "https://doi.org/10.1109/ACCESS.2025.3531302"
    }
   ],
   "lang": "en",
@@ -340,15 +413,15 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://ojs.aaai.org/index.php/AAAI/article/view/34262/36417"
+    "label": "pdf",
+    "href": "https://ojs.aaai.org/index.php/AAAI/article/download/34262/36417"
    },
    {
     "label": "link",
-    "href": "https://ojs.aaai.org/index.php/AAAI/article/view/34262"
+    "href": "https://doi.org/10.1609/aaai.v39i19.34262"
    },
    {
-    "label": "GitHub",
+    "label": "github",
     "href": "https://github.com/IT-fatica/MORE"
    }
   ],
@@ -366,6 +439,10 @@
   "award": null,
   "links": [
    {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12316313"
+   },
+   {
     "label": "link",
     "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003231884"
    }
@@ -380,7 +457,16 @@
   "title": "MOSAIC: 분자구조와 화학지식 임베딩을 통합한 약물-표적 상호작용 예측 프레임워크",
   "meta": "박경진, 허경영, 노다솜, 권선영*, 한국소프트웨어종합학술대회 논문집, pp.107-109, December 2025",
   "award": "우수논문상",
-  "links": [],
+  "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12577478"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12577478"
+   }
+  ],
   "lang": "ko",
   "featured": false
  },
@@ -391,7 +477,16 @@
   "title": "구조 일관성을 보장하는 그래프 기반 분자 토큰화",
   "meta": "허경영, 박경진, 권선영*, 한국소프트웨어종합학술대회 논문집, pp.149-151, December 2025",
   "award": null,
-  "links": [],
+  "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12577491"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12577491"
+   }
+  ],
   "lang": "ko",
   "featured": false
  },
@@ -402,7 +497,16 @@
   "title": "ECG 재구성 기반 자기지도학습을 위한 다중 마스킹 전략",
   "meta": "서민지, 허경영, 이찬, 권선영*, 한국소프트웨어종합학술대회 논문집, pp.173-175, December 2025",
   "award": null,
-  "links": [],
+  "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12577499"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12577499"
+   }
+  ],
   "lang": "ko",
   "featured": false
  },
@@ -413,7 +517,16 @@
   "title": "DDI 예측 연구의 현황과 한계: 실험 세팅의 불일치와 Inductive 평가의 부재",
   "meta": "노다솜, 조영빈, 권선영*, 한국소프트웨어종합학술대회 논문집, pp.217-219, December 2025",
   "award": null,
-  "links": [],
+  "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12577528"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12577528"
+   }
+  ],
   "lang": "ko",
   "featured": false
  },
@@ -424,7 +537,16 @@
   "title": "최신 대형 언어 모델 기법의 시계열 과제 적용 가능성 연구",
   "meta": "이재강, 허경영, 박경진, 노다솜, 권선영*, 한국소프트웨어종합학술대회 논문집, pp.220-222, December 2025",
   "award": null,
-  "links": [],
+  "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12577531"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12577531"
+   }
+  ],
   "lang": "ko",
   "featured": false
  },
@@ -435,7 +557,16 @@
   "title": "분자 그래프 신경망에서 Mixture of Experts 적용 효과 분석",
   "meta": "민수연, 이재강, 노다솜, 권선영*, 한국소프트웨어종합학술대회 논문집, pp.223-225, December 2025",
   "award": null,
-  "links": [],
+  "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12577536"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12577536"
+   }
+  ],
   "lang": "ko",
   "featured": false
  },
@@ -447,6 +578,10 @@
   "meta": "박경진, 허경영, 노다솜, 이찬, 권선영*, 한국컴퓨터종합학술대회 논문집, pp.1,345-1,347, July 2025",
   "award": null,
   "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12318507"
+   },
    {
     "label": "link",
     "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12318507"
@@ -464,6 +599,10 @@
   "award": null,
   "links": [
    {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12318528"
+   },
+   {
     "label": "link",
     "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12318528"
    }
@@ -479,6 +618,10 @@
   "meta": "민수연, 노다솜, 박경진, 권선영*, 한국컴퓨터종합학술대회 논문집, pp.1,413-1,415, July 2025",
   "award": null,
   "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12318530"
+   },
    {
     "label": "link",
     "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12318530"
@@ -496,6 +639,10 @@
   "award": null,
   "links": [
    {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12318524"
+   },
+   {
     "label": "link",
     "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12318524"
    }
@@ -510,7 +657,12 @@
   "title": "분자 그래프 분석을 위한 인코더 사전 학습 장치 및 방법",
   "meta": "손연경, 노다솜, 허경영, 박경진, 권선영 출원일: 2025년 01월 23일, 출원번호: 10-2025-0010161",
   "award": null,
-  "links": [],
+  "links": [
+   {
+    "label": "link",
+    "href": "https://scienceon.kisti.re.kr/srch/selectPORSrchPatent.do?cn=KOR1020250010161"
+   }
+  ],
   "lang": "ko",
   "featured": false
  },
@@ -523,12 +675,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
+    "label": "pdf",
     "href": "https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2825992/shin_2024_oi_241224_1730394554.22138.pdf"
    },
    {
     "label": "link",
-    "href": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2825992?guestAccessKey=79c2d4f6-e998-4f9e-b4e4-ca969276fe8b&utm_source=jps&utm_medium=email&utm_campaign=author_alert-jamanetwork&utm_content=author-author_engagement&utm_term=1m"
+    "href": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2825992"
    }
   ],
   "lang": "en",
@@ -545,12 +697,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
+    "label": "pdf",
     "href": "https://publications.ersnet.org/content/erjor/10/5/00166-2024.full.pdf"
    },
    {
     "label": "link",
-    "href": "https://openres.ersjournals.com/content/early/2024/07/04/23120541.00166-2024"
+    "href": "https://doi.org/10.1183/23120541.00166-2024"
    }
   ],
   "lang": "en",
@@ -565,12 +717,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
+    "label": "pdf",
     "href": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.202308915"
    },
    {
     "label": "link",
-    "href": "https://onlinelibrary.wiley.com/doi/10.1002/advs.202308915"
+    "href": "https://doi.org/10.1002/advs.202308915"
    }
   ],
   "lang": "en",
@@ -584,6 +736,10 @@
   "meta": "허경영, 손연경, 권선영*, 정보과학회 컴퓨팅의 실제 논문지, pp.594-599, November 2024",
   "award": null,
   "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11988994"
+   },
    {
     "label": "link",
     "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003136980"
@@ -601,6 +757,10 @@
   "award": null,
   "links": [
    {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11716718"
+   },
+   {
     "label": "link",
     "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003050656"
    }
@@ -616,6 +776,10 @@
   "meta": "노다솜, 손연경, 구본유, 권선영*, 정보과학회 컴퓨팅의 실제 논문지, pp.49-54, January 2024",
   "award": null,
   "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11666611"
+   },
    {
     "label": "link",
     "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003044436"
@@ -633,6 +797,10 @@
   "award": "최우수논문상",
   "links": [
    {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12041850"
+   },
+   {
     "label": "link",
     "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12041850"
    }
@@ -648,6 +816,10 @@
   "meta": "조영빈, 박경진, 노다솜, 서민지, 권선영*, 한국소프트웨어종합학술대회 논문집, pp.298-300, December 2024",
   "award": "우수논문상",
   "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12041869"
+   },
    {
     "label": "link",
     "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12041869"
@@ -665,6 +837,10 @@
   "award": "우수발표논문상",
   "links": [
    {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12041847"
+   },
+   {
     "label": "link",
     "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12041847"
    }
@@ -680,6 +856,10 @@
   "meta": "이 찬, 노윤우, 유은진, 전한나, 권선영*, 한국소프트웨어종합학술대회 논문집, pp.223-225, December 2024",
   "award": "우수발표논문상",
   "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12041844"
+   },
    {
     "label": "link",
     "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12041844"
@@ -697,6 +877,10 @@
   "award": null,
   "links": [
    {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12042107"
+   },
+   {
     "label": "link",
     "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12042107"
    }
@@ -712,6 +896,10 @@
   "meta": "박경진, 허경영, 노다솜, 권선영*, 한국소프트웨어종합학술대회 논문집, pp.244-246, December 2024",
   "award": null,
   "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12041851"
+   },
    {
     "label": "link",
     "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12041851"
@@ -729,6 +917,10 @@
   "award": "학부생부문 장려상",
   "links": [
    {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12042254"
+   },
+   {
     "label": "link",
     "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12042254"
    }
@@ -745,8 +937,12 @@
   "award": null,
   "links": [
    {
-    "label": "link",
+    "label": "pdf",
     "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11862073"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11862073"
    }
   ],
   "lang": "ko",
@@ -761,8 +957,12 @@
   "award": null,
   "links": [
    {
-    "label": "link",
+    "label": "pdf",
     "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11862112"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11862112"
    }
   ],
   "lang": "ko",
@@ -777,8 +977,12 @@
   "award": null,
   "links": [
    {
-    "label": "link",
+    "label": "pdf",
     "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11862125"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11862125"
    }
   ],
   "lang": "ko",
@@ -793,8 +997,12 @@
   "award": "학부생부문 우수상",
   "links": [
    {
-    "label": "link",
+    "label": "pdf",
     "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11862464"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11862464"
    }
   ],
   "lang": "ko",
@@ -807,7 +1015,12 @@
   "title": "분자 문자열에서 특성화 토큰을 생성하는 방법 및 장치",
   "meta": "박경진, 노다솜, 권선영 출원일: 2024년 08월 29일, 출원번호: 10-2024-0117146",
   "award": null,
-  "links": [],
+  "links": [
+   {
+    "label": "link",
+    "href": "https://scienceon.kisti.re.kr/srch/selectPORSrchPatent.do?cn=KOR1020240117146"
+   }
+  ],
   "lang": "ko",
   "featured": false
  },
@@ -819,10 +1032,6 @@
   "meta": "임현진, 강재민, 구본유, 권선영 출원일: 2022년 07월 12일, 출원번호: 10-2022-0085915 등록일: 2024년 04월 02일, 등록번호: 10-2655363-0000",
   "award": null,
   "links": [
-   {
-    "label": "link",
-    "href": "https://scienceon.kisti.re.kr/srch/selectPORSrchPatent.do?cn=KOR1020220085915"
-   },
    {
     "label": "link",
     "href": "https://scienceon.kisti.re.kr/srch/selectPORSrchPatent.do?cn=KOR1020220085915"
@@ -840,12 +1049,16 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://academic.oup.com/bioinformatics/article-pdf/39/6/btad371/50664588/btad371.pdf"
+    "label": "pdf",
+    "href": "https://academic.oup.com/bioinformatics/article-pdf/39/6/btad371/58549346/btad371.pdf"
    },
    {
     "label": "link",
-    "href": "https://academic.oup.com/bioinformatics/article/39/6/btad371/7192173?utm_source=advanceaccess&utm_campaign=bioinformatics&utm_medium=email"
+    "href": "https://doi.org/10.1093/bioinformatics/btad371"
+   },
+   {
+    "label": "github",
+    "href": "https://github.com/moonkisung/3DGCL"
    }
   ],
   "lang": "en",
@@ -862,12 +1075,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cbin.11459"
+    "label": "pdf",
+    "href": "https://e-century.us/files/ajcr/13/4/ajcr0148557.pdf"
    },
    {
     "label": "link",
-    "href": "https://e-century.us/files/ajcr/13/4/ajcr0148557.pdf"
+    "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10164804/"
    }
   ],
   "lang": "en",
@@ -881,6 +1094,10 @@
   "meta": "강재민, 임현진, 구본유, 권선영*, 정보과학회 컴퓨팅의 실제 논문지, pp.357-363, August 2023",
   "award": null,
   "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11495806"
+   },
    {
     "label": "link",
     "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002985783"
@@ -898,8 +1115,12 @@
   "award": "우수발표논문상",
   "links": [
    {
-    "label": "link",
+    "label": "pdf",
     "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11705254"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11705254"
    }
   ],
   "lang": "ko",
@@ -914,8 +1135,12 @@
   "award": null,
   "links": [
    {
-    "label": "link",
+    "label": "pdf",
     "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11705231"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11705231"
    }
   ],
   "lang": "ko",
@@ -930,8 +1155,12 @@
   "award": null,
   "links": [
    {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11705271"
+   },
+   {
     "label": "link",
-    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11705231"
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11705271"
    }
   ],
   "lang": "ko",
@@ -946,8 +1175,12 @@
   "award": null,
   "links": [
    {
-    "label": "link",
+    "label": "pdf",
     "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11705608"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11705608"
    }
   ],
   "lang": "ko",
@@ -962,8 +1195,12 @@
   "award": "우수논문상",
   "links": [
    {
-    "label": "link",
+    "label": "pdf",
     "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11488247"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11488247"
    }
   ],
   "lang": "ko",
@@ -978,8 +1215,12 @@
   "award": "우수발표논문상",
   "links": [
    {
-    "label": "link",
+    "label": "pdf",
     "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11488245"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11488245"
    }
   ],
   "lang": "ko",
@@ -994,8 +1235,12 @@
   "award": null,
   "links": [
    {
-    "label": "link",
+    "label": "pdf",
     "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11488160"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11488160"
    }
   ],
   "lang": "ko",
@@ -1010,8 +1255,12 @@
   "award": null,
   "links": [
    {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11488286"
+   },
+   {
     "label": "link",
-    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11488245"
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11488286"
    }
   ],
   "lang": "ko",
@@ -1026,8 +1275,12 @@
   "award": null,
   "links": [
    {
-    "label": "link",
+    "label": "pdf",
     "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11488161"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11488161"
    }
   ],
   "lang": "ko",
@@ -1042,12 +1295,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
+    "label": "pdf",
     "href": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9998502"
    },
    {
     "label": "link",
-    "href": "https://ieeexplore.ieee.org/abstract/document/9998502"
+    "href": "https://doi.org/10.1109/ACCESS.2022.3232036"
    }
   ],
   "lang": "en",
@@ -1062,12 +1315,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://atm.amegroups.com/article/view/96115/html"
+    "label": "pdf",
+    "href": "https://atm.amegroups.com/article/download/96115/pdf"
    },
    {
     "label": "link",
-    "href": "https://atm.amegroups.com/article/view/96115/pdf"
+    "href": "https://doi.org/10.21037/atm-22-470"
    }
   ],
   "lang": "en",
@@ -1082,11 +1335,15 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://www.icpr2022.com/"
+    "label": "pdf",
+    "href": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9956568"
    },
    {
-    "label": "source code",
+    "label": "link",
+    "href": "https://doi.org/10.1109/ICPR56361.2022.9956568"
+   },
+   {
+    "label": "github",
     "href": "https://github.com/ai-kmu/Fall_Detection_using_multihorizon_forecasting"
    }
   ],
@@ -1101,6 +1358,10 @@
   "meta": "신예원, 문기성, 정영석, 권선영*, 정보과학회논문지, pp.999-1,008, November 2022",
   "award": null,
   "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11158128"
+   },
    {
     "label": "link",
     "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002895761"
@@ -1118,8 +1379,12 @@
   "award": null,
   "links": [
    {
-    "label": "link",
+    "label": "pdf",
     "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11149402"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11149402"
    }
   ],
   "lang": "ko",
@@ -1134,8 +1399,12 @@
   "award": null,
   "links": [
    {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11224257"
+   },
+   {
     "label": "link",
-    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11224257&googleIPSandBox=false&mark=0&ipRange=false&accessgl=Y&language=ko_KR&hasTopBanner=true"
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11224257"
    }
   ],
   "lang": "ko",
@@ -1150,8 +1419,12 @@
   "award": "우수발표논문상",
   "links": [
    {
-    "label": "link",
+    "label": "pdf",
     "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11113538"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11113538"
    }
   ],
   "lang": "ko",
@@ -1166,8 +1439,12 @@
   "award": null,
   "links": [
    {
-    "label": "link",
+    "label": "pdf",
     "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11113583"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11113583"
    }
   ],
   "lang": "ko",
@@ -1182,12 +1459,16 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://ieeexplore.ieee.org/document/9614131"
+    "label": "pdf",
+    "href": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9614131"
    },
    {
     "label": "link",
-    "href": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9614131"
+    "href": "https://doi.org/10.1109/ACCESS.2021.3127957"
+   },
+   {
+    "label": "github",
+    "href": "https://github.com/nascup/nascup"
    }
   ],
   "lang": "en",
@@ -1202,12 +1483,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://ieeexplore.ieee.org/document/9583282"
+    "label": "pdf",
+    "href": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9583282"
    },
    {
     "label": "link",
-    "href": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9583282"
+    "href": "https://doi.org/10.1109/ACCESS.2021.3121708"
    }
   ],
   "lang": "en",
@@ -1222,12 +1503,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
+    "label": "pdf",
     "href": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9358140"
    },
    {
     "label": "link",
-    "href": "https://ieeexplore.ieee.org/document/9358140"
+    "href": "https://doi.org/10.1109/ACCESS.2021.3060441"
    }
   ],
   "lang": "en",
@@ -1242,12 +1523,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://pdf.sciencedirectassets.com/272229/1-s2.0-S1568494621X00038/1-s2.0-S1568494621000399/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEC4aCXVzLWVhc3QtMSJIMEYCIQDs8UXDoWQVAT8VQ65UVdec4bPVocw2%2BFhjUOsCrorYlwIhAIZwE%2FPW8aeV3aYacYvPTGA8LHVZMZoilHtYAoNh2n7rKrwFCLf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQBRoMMDU5MDAzNTQ2ODY1IgzSbMDgbVPeiuR%2FKvsqkAWQgMSbSr1sZJoiwBoh4T61Imd1QaWCOGBjHjWXL67aumL4Y97MJW1nDBqJlizqvkVf0oNCT%2Bi%2FKZY5xiqXDpNR89DidAu%2BPYu6kdO8nrPlhj3OE4NttNBCm0U84PsSHLHoJcEAWlLXOj2zZzZn8LayPKuJRSQsji94boRp2K58ClWY%2FL33JEPzgEpHg3jIOqeI53tDPo71W6FzvcYueCZmTGZ06GoxhTvcMibtQJvm8bMdpgw7XSde9n%2FIpN%2FMxvKIv5u5qq8%2BkmRhDi61hJ%2BGxA%2Fq%2BbDJfhlJ2eu8BqZeeqUBVfki%2Fk1SH5P5z8v%2B2PdMbyI2GGWpCuqsa%2Bs4birzN%2B8zA%2BwCwRCQpZZLUAsnKSOSMkc00FGd%2BGoBGLTgHr1qpRm5TdkkNUReW4CRVwnPXrAOyByWPzOe%2FWv442Scud6g8Uv1VwjSdrz8ZhzTSzKb%2Fi%2F8abRI26uvk67hy2J8%2BHqdDnjOVifM5jW05ttL88Kpb2tP8i8k%2BTUIiwMedNeJCto3vo7myoz7L4tMEFkq%2Fh9rJyIXjuRzFBRv1xKCXbAQBBPaxR3vmbRn2Gb%2BuJPu%2FSU5frKyP5WnmXU9oz3aWYL1EiwUZMN20FVcubaojrQ%2Ffuv8J6mcA90ARd4sMRpNgpFSEZTBYiDuMYvAlzXz61egt4kF4NIS4B5TGpIXEnl10fDUMkKjZ6cXtIENclXm6KgxQp2crW5ybgxPwcPEu0wF3m2QhjZ1LZz7t0mXG2g0c7Y69rFHi06q2GyqmZaCs0Uf6RQwuJ7rpwDBpSyOMXB8eBmb%2B3cbsQudwjPf9JMjrz5%2FtIao5pPK3WvhX6S3PBg8jO8ZZvGUNpN5Y%2BKtUOAGia67x21baKdWFncGzDDe2Mu5BjqwAY6tYHiMukadZTzY5%2FBe61bVQ8yt2U1ZDJT%2FeviuP0%2Bsu6YTeCdiE2uKPQGUFGphxX4nc5AR1PQUoNzpAU3rM9XoIiU%2BjWTtLVgvM%2BWr9ccuDDF%2BcdrGskLla2ZFHMLC40619%2B9%2FtvKon82kVHJ%2FPPjMiDDAwmh3LbJ%2BM9Nyx4%2Fqs4IIQ69lAAmqSE0EBYQFHID5%2Bp4MIpOkquHT9oOjX4491ZAK7C%2FYyu2e2hY5Zhj0&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20241112T070752Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTY37IO6FIC%2F20241112%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=82897950a6f246b17be2c3bd8ec66b8744ac88e197290637c344b4799f94fe6e&hash=02408cee0d820c73995ffb4cc21fe76550a6189979f81012982a682c7ba095fd&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S1568494621000399&tid=spdf-201d7a26-7da5-4909-be19-2261a1803f21&sid=6becbe513fead146b96940d-1b82d69f5ea6gxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=11145b0b53570157575d07&rr=8e14b003ee0fd1d9&cc=kr"
+    "label": "pdf",
+    "href": "https://www.sciencedirect.com/science/article/pii/S1568494621000399/pdf"
    },
    {
     "label": "link",
-    "href": "https://www.sciencedirect.com/science/article/pii/S1568494621000399"
+    "href": "https://doi.org/10.1016/j.asoc.2021.107116"
    }
   ],
   "lang": "en",
@@ -1262,8 +1543,12 @@
   "award": "우수발표논문상",
   "links": [
    {
-    "label": "link",
+    "label": "pdf",
     "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11035837"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11035837"
    }
   ],
   "lang": "ko",
@@ -1278,8 +1563,12 @@
   "award": null,
   "links": [
    {
-    "label": "link",
+    "label": "pdf",
     "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11035841"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11035841"
    }
   ],
   "lang": "ko",
@@ -1294,8 +1583,12 @@
   "award": null,
   "links": [
    {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE10583058"
+   },
+   {
     "label": "link",
-    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE10583058&googleIPSandBox=false&mark=0&minRead=5&ipRange=false&b2cLoginYN=false&icstClss=010000&isPDFSizeAllowed=true&accessgl=Y&language=ko_KR&hasTopBanner=true"
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10583058"
    }
   ],
   "lang": "ko",
@@ -1326,12 +1619,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://clincancerres.aacrjournals.org/content/clincanres/early/2020/10/07/1078-0432.CCR-20-2107.full-text.pdf"
+    "label": "pdf",
+    "href": "https://aacrjournals.org/clincancerres/article-pdf/26/24/6513/2064166/6513.pdf"
    },
    {
     "label": "link",
-    "href": "https://clincancerres.aacrjournals.org/content/early/2020/10/07/1078-0432.CCR-20-2107"
+    "href": "https://doi.org/10.1158/1078-0432.CCR-20-2107"
    }
   ],
   "lang": "en",
@@ -1346,12 +1639,16 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://proceedings.neurips.cc//paper/2020/file/74de5f915765ea59816e770a8e686f38-Paper.pdf"
+    "label": "pdf",
+    "href": "https://proceedings.neurips.cc/paper/2020/file/74de5f915765ea59816e770a8e686f38-Paper.pdf"
    },
    {
     "label": "link",
     "href": "https://papers.nips.cc/paper/2020/hash/74de5f915765ea59816e770a8e686f38-Abstract.html"
+   },
+   {
+    "label": "github",
+    "href": "https://github.com/mlvlab/SELAR"
    }
   ],
   "lang": "en",
@@ -1368,12 +1665,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "http://securedata.lol/camera_ready/5.pdf"
+    "label": "pdf",
+    "href": "https://securedata.lol/camera_ready/5.pdf"
    },
    {
-    "label": "YouTube",
-    "href": "https://youtu.be/0QwsAy_6-Qc"
+    "label": "link",
+    "href": "https://securedata.lol/"
    }
   ],
   "lang": "en",
@@ -1388,7 +1685,7 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
+    "label": "pdf",
     "href": "https://grlplus.github.io/papers/89.pdf"
    },
    {
@@ -1408,12 +1705,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://arxiv.org/pdf/2007.02334.pdf"
+    "label": "pdf",
+    "href": "http://papers.adkdd.org/2020/papers/adkdd20-shin-multi-manifold.pdf"
    },
    {
     "label": "link",
-    "href": "https://arxiv.org/abs/2007.02334"
+    "href": "https://www.adkdd.org/papers/multi-manifold-learning-for-large-scale-targeted-advertising-system/2020"
    }
   ],
   "lang": "en",
@@ -1428,8 +1725,12 @@
   "award": null,
   "links": [
    {
+    "label": "pdf",
+    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE10529679"
+   },
+   {
     "label": "link",
-    "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE10529679&googleIPSandBox=false&mark=0&minRead=5&ipRange=false&b2cLoginYN=false&icstClss=010000&isPDFSizeAllowed=true&accessgl=Y&language=ko_KR&hasTopBanner=true"
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10529679"
    }
   ],
   "lang": "ko",
@@ -1444,8 +1745,12 @@
   "award": null,
   "links": [
    {
-    "label": "link",
+    "label": "pdf",
     "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE10498675"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10498675"
    }
   ],
   "lang": "ko",
@@ -1460,8 +1765,12 @@
   "award": null,
   "links": [
    {
-    "label": "link",
+    "label": "pdf",
     "href": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE10498674"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10498674"
    }
   ],
   "lang": "en",
@@ -1475,10 +1784,6 @@
   "meta": "한원식, 이한별, 박인애, 유한석, 안세현, 이종원, 이새별, 이희진, 김애리, 김정렬, 윤성로, 김선, 권선영, 김민수,. 조정희 출원일: 2017년 11월 10일, 출원번호: 10-2017-0149834 등록일: 2020년 01월 22일, 등록번호: 10-2071491-0000",
   "award": null,
   "links": [
-   {
-    "label": "link",
-    "href": "https://scienceon.kisti.re.kr/srch/selectPORSrchPatent.do?cn=KOR1020170149834"
-   },
    {
     "label": "link",
     "href": "https://scienceon.kisti.re.kr/srch/selectPORSrchPatent.do?cn=KOR1020170149834"
@@ -1496,12 +1801,16 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://bmcbioinformatics.biomedcentral.com/track/pdf/10.1186/s12859-019-3135-4"
+    "label": "pdf",
+    "href": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/s12859-019-3135-4.pdf"
    },
    {
     "label": "link",
-    "href": "https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-019-3135-4"
+    "href": "https://doi.org/10.1186/s12859-019-3135-4"
+   },
+   {
+    "label": "github",
+    "href": "https://github.com/hobae/QSAR"
    }
   ],
   "lang": "en",
@@ -1516,12 +1825,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8428455"
+    "label": "pdf",
+    "href": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8428455"
    },
    {
     "label": "link",
-    "href": "https://ieeexplore.ieee.org/document/8428455"
+    "href": "https://doi.org/10.1109/TCBB.2018.2864149"
    }
   ],
   "lang": "en",
@@ -1536,12 +1845,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://www.medicaljournals.se/acta/content_files/files/pdf/99/3/5358.pdf"
+    "label": "pdf",
+    "href": "https://medicaljournalssweden.se/actadv/article/download/3115/4898"
    },
    {
     "label": "link",
-    "href": "https://snucm.elsevierpure.com/en/publications/changes-in-lesional-and-non-lesional-skin-microbiome-during-treat"
+    "href": "https://doi.org/10.2340/00015555-3089"
    }
   ],
   "lang": "en",
@@ -1556,12 +1865,16 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://watermark.silverchair.com/bty418.pdf?token=AQECAHi208BE49Ooan9kkhW_Ercy7Dm3ZL_9Cf3qfKAc485ysgAAAtkwggLVBgkqhkiG9w0BBwagggLGMIICwgIBADCCArsGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMXbNKV_Uuj-gNhyvnAgEQgIICjLRWyFNDNtgZNQ-bjqY4XodbhcSzEmdD14iljP2-xxD7y-eq1dgFCqbAMqQ3Pyw3etyEHAUUVOrkL_hfZiqYfLBzXc5EzIl6-69Jp01eOAY_JcR9JMmDTOfdevIMEN3XAZGiqV7ITOSgES1OcGse_UAaWGwjhkDwuUzfxNPop_w8rzev1gCTWeVGP5du62hLkGLAvj8IxcnmpJBfl1pfRoSZLAL9AreRmNAeWdXICTZLoSOPquDwi5YLossjJPPfN719IAZGfn277_RHJRdqmWcUrmiilGJW0byx6PhLQjjAOzi_YpzaU2Z5CDNAtJwBiUET8edYYKK7sSeaRUk62JQLsBarrEel90Q1P4zTA8Pw2s_XXXT2_i_uDTmtI0dMIhNPgEWqvudypL5Za9PSgzqzhkLGCDtBKA5shVXU5W1BzcJvpEUpDmcVwxMvJ8DWrVEWZmQQleGs_Esl02VlY8ZQkr79ho3TQ_-2xe3jFTSEw0afUnBmZKfc3C92-pjBBFwRHnoh80VE7LV2owtk5X6dgrKAi6fHCRxDgeQsbxHxYl8VvBR5hw5bR84waxouFEbGuaKwg8Uo6eooIlmG6p2yFbzKHjB7pXUxLrtD3t9zZBlKHylhJZA1xOu0b460h1hs0qBZL8yGqmurjJUymhuCDodshdVpm5TwAW5kCmzKkHqmIqD9SNKjpCwxCuj79Qmyt-PuSDWfXwGgwIimyslKgVZ4wSuT93q85TGaBIAXGuSIPRkwbtt183u_pW5bAm-jTZQ9-7BRBoRQVk9zM0CPObO5Bt6szOHW18CLzmUmNDagdOMzr53C1oLOoyrd4VvBHUv9cKflnae6ZUw9VmuwOGCCr1wbdU233EQ"
+    "label": "pdf",
+    "href": "https://academic.oup.com/bioinformatics/article-pdf/34/22/3889/26441464/bty418.pdf"
    },
    {
     "label": "link",
-    "href": "https://academic.oup.com/bioinformatics/article/34/22/3889/5021689"
+    "href": "https://doi.org/10.1093/bioinformatics/bty418"
+   },
+   {
+    "label": "github",
+    "href": "https://github.com/nofundamental/lncRNAnet"
    }
   ],
   "lang": "en",
@@ -1576,12 +1889,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
+    "label": "pdf",
     "href": "https://journals.sagepub.com/doi/pdf/10.1177/2309499017716243"
    },
    {
     "label": "link",
-    "href": "https://pubmed.ncbi.nlm.nih.gov/28659051/"
+    "href": "https://doi.org/10.1177/2309499017716243"
    }
   ],
   "lang": "en",
@@ -1596,12 +1909,16 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://bmcbioinformatics.biomedcentral.com/track/pdf/10.1186/1471-2105-15-S9-S10.pdf"
+    "label": "pdf",
+    "href": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/1471-2105-15-S9-S10.pdf"
    },
    {
     "label": "link",
-    "href": "https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-15-S9-S10"
+    "href": "https://doi.org/10.1186/1471-2105-15-S9-S10"
+   },
+   {
+    "label": "github",
+    "href": "https://github.com/k-medai/CASPER"
    }
   ],
   "lang": "en",
@@ -1614,7 +1931,16 @@
   "title": "The Analysis of Genome Database Compaction based on Sequence Similarity",
   "meta": "Sunyoung Kwon, Byunghan Lee, Seunghyun Park, Jeonghee Jo, and Sungroh Yoon, KIISE Transactions on Computing Practices, Vol. 23, No. 4, pp. 250-255, April 2017",
   "award": null,
-  "links": [],
+  "links": [
+   {
+    "label": "pdf",
+    "href": "https://www.kiise.or.kr/e_journal/2017/4/KTCP/pdf/08.pdf"
+   },
+   {
+    "label": "link",
+    "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07153953"
+   }
+  ],
   "lang": "en",
   "featured": false
  },
@@ -1649,12 +1975,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://arxiv.org/pdf/1704.08443.pdf"
+    "label": "pdf",
+    "href": "https://psb.stanford.edu/psb-online/proceedings/psb19/bae.pdf"
    },
    {
     "label": "link",
-    "href": "https://arxiv.org/abs/1704.08443"
+    "href": "https://doi.org/10.1142/9789813279827_0009"
    }
   ],
   "lang": "en",
@@ -1669,12 +1995,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
+    "label": "pdf",
     "href": "https://dl.acm.org/doi/pdf/10.1145/3107411.3107451"
    },
    {
     "label": "link",
-    "href": "https://dl.acm.org/doi/10.1145/3107411.3107451"
+    "href": "https://doi.org/10.1145/3107411.3107451"
    }
   ],
   "lang": "en",
@@ -1689,8 +2015,8 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://arxiv.org/pdf/1511.04944.pdf"
+    "label": "pdf",
+    "href": "https://arxiv.org/pdf/1511.04944"
    },
    {
     "label": "link",
@@ -1709,12 +2035,16 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "https://bmcbioinformatics.biomedcentral.com/track/pdf/10.1186/1471-2105-15-S9-S10.pdf"
+    "label": "pdf",
+    "href": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/1471-2105-15-S9-S10.pdf"
    },
    {
     "label": "link",
-    "href": "https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-15-S9-S10"
+    "href": "https://doi.org/10.1186/1471-2105-15-S9-S10"
+   },
+   {
+    "label": "github",
+    "href": "https://github.com/k-medai/CASPER"
    }
   ],
   "lang": "en",
@@ -1729,12 +2059,12 @@
   "award": null,
   "links": [
    {
-    "label": "preprint",
-    "href": "http://nzin.snu.ac.kr/wp-content/uploads/2016/01/2013-EMBS-In-depth.pdf"
+    "label": "pdf",
+    "href": "https://data.snu.ac.kr/wp-content/uploads/2016/01/2013-EMBS-In-depth.pdf"
    },
    {
     "label": "link",
-    "href": "https://pubmed.ncbi.nlm.nih.gov/24109767/"
+    "href": "https://doi.org/10.1109/EMBC.2013.6609580"
    }
   ],
   "lang": "en",
@@ -1748,10 +2078,6 @@
   "meta": "한원식, 이한별, 윤성로, 김선, 권선영, 김민수, 김효기, 한효준 출원일: 2017년 10월 20일, 출원번호: 10-2017-0136293 등록일: 2019년 07월 11일, 등록번호: 10-2001153-0000",
   "award": null,
   "links": [
-   {
-    "label": "link",
-    "href": "https://scienceon.kisti.re.kr/srch/selectPORSrchPatent.do?cn=KOR1020170136293&dbt=KPTN"
-   },
    {
     "label": "link",
     "href": "https://scienceon.kisti.re.kr/srch/selectPORSrchPatent.do?cn=KOR1020170136293&dbt=KPTN"
