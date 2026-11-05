@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026.10.16",
+  "title": "Towards Delta Representations in Molecular Learning",
+  "presenter": "Dasom Noh",
+  "slides": {
+   "file": "/files/seminars/2026-10-16-delta-representations.pdf",
+   "ext": "pdf"
+  },
+  "thumb": "/img/seminars/2026-10-16-delta-representations.jpg"
+ },
+ {
+  "date": "2026.09.18",
+  "title": "MotionDiffuser: Controllable Multi-Agent Motion Prediction using Diffusion",
+  "presenter": "Jaekang Lee",
+  "slides": {
+   "file": "/files/seminars/2026-09-18-motiondiffuser.pdf",
+   "ext": "pdf"
+  },
+  "thumb": "/img/seminars/2026-09-18-motiondiffuser.jpg"
+ },
+ {
   "date": "2026.09.10",
   "title": "Controllable Molecular Editing: MEGA and RASE",
   "presenter": "GyoungJin Park",
@@ -58,6 +78,26 @@
   },
   "thumb": "/img/seminars/1FIUxquZ8z5MrTZrQZ-b8dBKF5epeJSJH.jpg",
   "pages": 29
+ },
+ {
+  "date": "2026.07.10",
+  "title": "World Models",
+  "presenter": "Jinyoung Yoo",
+  "slides": {
+   "file": "/files/seminars/2026-07-10-world-models.pdf",
+   "ext": "pdf"
+  },
+  "thumb": "/img/seminars/2026-07-10-world-models.jpg"
+ },
+ {
+  "date": "2026.07.03",
+  "title": "Plausible Is Not Grounded: Claim-Level Waveform Grounding for ECG Report Generation and Evaluation",
+  "presenter": "Minjy Suh",
+  "slides": {
+   "file": "/files/seminars/2026-07-03-plausible-is-not-grounded.pdf",
+   "ext": "pdf"
+  },
+  "thumb": "/img/seminars/2026-07-03-plausible-is-not-grounded.jpg"
  },
  {
   "date": "2026.06.16",
