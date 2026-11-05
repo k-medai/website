@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026.11.05",
+  "title": "FragFM: Hierarchical Framework for Efficient Molecule Generation via Fragment-Level Discrete Flow Matching",
+  "presenter": "Gyoungyoung Heo",
+  "slides": {
+   "file": "/files/seminars/2026-11-05-fragfm.pdf",
+   "ext": "pdf"
+  },
+  "thumb": "/img/seminars/2026-11-05-fragfm.jpg"
+ },
+ {
+  "date": "2026.10.30",
+  "title": "Steer Like the LLM: Activation Steering that Mimics Prompting",
+  "presenter": "Suyeon Min",
+  "slides": {
+   "file": "/files/seminars/2026-10-30-steer-like-the-llm.pdf",
+   "ext": "pdf"
+  },
+  "thumb": "/img/seminars/2026-10-30-steer-like-the-llm.jpg"
+ },
+ {
   "date": "2026.10.16",
   "title": "Towards Delta Representations in Molecular Learning",
   "presenter": "Dasom Noh",
