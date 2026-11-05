@@ -4,40 +4,48 @@
   "title": "FragFM: Hierarchical Framework for Efficient Molecule Generation via Fragment-Level Discrete Flow Matching",
   "presenter": "Gyoungyoung Heo",
   "slides": {
-   "file": "/files/seminars/2026-11-05-fragfm.pdf",
+   "drive": "1bMf9pFW5JIZq7s7-Qo44WLhf-P57e1Gb",
+   "name": "FragFM_seminar.pdf",
    "ext": "pdf"
   },
-  "thumb": "/img/seminars/2026-11-05-fragfm.jpg"
+  "thumb": "/img/seminars/1bMf9pFW5JIZq7s7-Qo44WLhf-P57e1Gb.jpg",
+  "pages": 36
  },
  {
   "date": "2026.10.30",
   "title": "Steer Like the LLM: Activation Steering that Mimics Prompting",
   "presenter": "Suyeon Min",
   "slides": {
-   "file": "/files/seminars/2026-10-30-steer-like-the-llm.pdf",
+   "drive": "1w4OaLWPuQYvgwM8VoBeNsHOgnSDV8BKQ",
+   "name": "Steer_Like_the_LLM.pdf",
    "ext": "pdf"
   },
-  "thumb": "/img/seminars/2026-10-30-steer-like-the-llm.jpg"
+  "thumb": "/img/seminars/1w4OaLWPuQYvgwM8VoBeNsHOgnSDV8BKQ.jpg",
+  "pages": 22
  },
  {
   "date": "2026.10.16",
   "title": "Towards Delta Representations in Molecular Learning",
   "presenter": "Dasom Noh",
   "slides": {
-   "file": "/files/seminars/2026-10-16-delta-representations.pdf",
+   "drive": "1gQFDTWjorYxnaaojPA94NLlZIyUxBPwH",
+   "name": "[20261016] Delta_Representations (1).pdf",
    "ext": "pdf"
   },
-  "thumb": "/img/seminars/2026-10-16-delta-representations.jpg"
+  "thumb": "/img/seminars/1gQFDTWjorYxnaaojPA94NLlZIyUxBPwH.jpg",
+  "pages": 26
  },
  {
   "date": "2026.09.18",
   "title": "MotionDiffuser: Controllable Multi-Agent Motion Prediction using Diffusion",
   "presenter": "Jaekang Lee",
   "slides": {
-   "file": "/files/seminars/2026-09-18-motiondiffuser.pdf",
+   "drive": "1mUo3uQ2lp8OxHQhu4YDdmEUNSKUi7dX4",
+   "name": "MotionDiffuser Controllable Multi-Agent Motion Prediction using Diffusion (1).pdf",
    "ext": "pdf"
   },
-  "thumb": "/img/seminars/2026-09-18-motiondiffuser.jpg"
+  "thumb": "/img/seminars/1mUo3uQ2lp8OxHQhu4YDdmEUNSKUi7dX4.jpg",
+  "pages": 25
  },
  {
   "date": "2026.09.10",
@@ -104,20 +112,24 @@
   "title": "World Models",
   "presenter": "Jinyoung Yoo",
   "slides": {
-   "file": "/files/seminars/2026-07-10-world-models.pdf",
+   "drive": "1J7PSx4TZi38IauAhpPLDCEvPCpkdW4Me",
+   "name": "World Model (1).pdf",
    "ext": "pdf"
   },
-  "thumb": "/img/seminars/2026-07-10-world-models.jpg"
+  "thumb": "/img/seminars/1J7PSx4TZi38IauAhpPLDCEvPCpkdW4Me.jpg",
+  "pages": 22
  },
  {
   "date": "2026.07.03",
   "title": "Plausible Is Not Grounded: Claim-Level Waveform Grounding for ECG Report Generation and Evaluation",
   "presenter": "Minjy Suh",
   "slides": {
-   "file": "/files/seminars/2026-07-03-plausible-is-not-grounded.pdf",
+   "drive": "1R28v1DduHvKWLMX2qdl45x-ek_yqgbwN",
+   "name": "Plausible Is Not Grounded.pdf",
    "ext": "pdf"
   },
-  "thumb": "/img/seminars/2026-07-03-plausible-is-not-grounded.jpg"
+  "thumb": "/img/seminars/1R28v1DduHvKWLMX2qdl45x-ek_yqgbwN.jpg",
+  "pages": 31
  },
  {
   "date": "2026.06.16",
