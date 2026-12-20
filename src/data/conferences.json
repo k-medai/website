@@ -1,5 +1,14 @@
 [
   {
+    "slug": "2026-neurips-sydney",
+    "name": "NeurIPS 2026",
+    "fullName": "40th Annual Conference on Neural Information Processing Systems",
+    "location": "Sydney, Australia",
+    "dates": "2026.12.06 – 12.12",
+    "papers": [],
+    "note": ""
+  },
+  {
     "slug": "2026-miccai-strasbourg",
     "name": "MICCAI 2026",
     "fullName": "29th International Conference on Medical Image Computing and Computer Assisted Intervention",
