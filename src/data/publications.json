@@ -1,5 +1,18 @@
 [
  {
+  "id": "p106",
+  "year": "2027",
+  "type": "International (Conference)",
+  "title": "GraphBTE: Graph Byte Triple Encoding",
+  "meta": "Gyoungyoung Heo, Sunyoung Kwon, International Conference on Learning Representations (ICLR), 2027",
+  "award": null,
+  "links": [],
+  "lang": "en",
+  "featured": true,
+  "authors": "Gyoungyoung Heo, Sunyoung Kwon",
+  "venue": "ICLR"
+ },
+ {
   "id": "p1",
   "year": "2026",
   "type": "International (Journal)",
