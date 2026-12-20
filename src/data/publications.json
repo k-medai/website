@@ -63,7 +63,16 @@
   "title": "Revisiting the Evaluation of Molecular Property Understanding in LLMs from a Relative Perspective",
   "meta": "Jiseok Oh, Dasom Noh, Gyoung Jin Park, Gyoungyoung Heo, Sunyoung Kwon*, Workshop on AI for Drug Discovery: Bridging the Translation Gap - NeurIPS 2026, December 2026",
   "award": null,
-  "links": [],
+  "links":[
+   {
+    "label": "pdf",
+    "href": "https://openreview.net/pdf?id=UxrLIrc9AD"
+   },
+   {
+    "label": "link",
+    "href": "https://openreview.net/forum?id=UxrLIrc9AD"
+   }
+  ],
   "lang": "en",
   "featured": false
  },
